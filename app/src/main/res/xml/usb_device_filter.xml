@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Espressif native USB (ESP32-C5/C6/S3 USB JTAG/serial) -->
+    <usb-device vendor-id="12346" />
+    <!-- common USB-UART bridges on ESP32 boards: CP210x, CH34x, FTDI -->
+    <usb-device vendor-id="4292" />
+    <usb-device vendor-id="6790" />
+    <usb-device vendor-id="1027" />
+</resources>
